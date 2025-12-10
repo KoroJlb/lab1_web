@@ -1,0 +1,137 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.grid-container {
+  display: grid;
+  min-height: 100vh;
+  width: 100%;
+  grid-template-columns: 1fr 0.2fr 1fr 0.2fr 1fr 0.2fr 1fr;
+  grid-template-rows: auto max-content 1fr auto;
+  gap: 0;
+  background: #cfe2f3;
+  box-sizing: border-box;
+}
+
+
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 15px;
+  border: 1px solid black;
+  background: white;
+  min-height: 100px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+
+.b2 { 
+  grid-column: 1 / 2; 
+  grid-row: 2 / 4; 
+  background: #fce5cd; 
+  margin-right: 5px;
+}
+
+.b2 .image {
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0;
+  border: 1px solid #999;
+}
+
+
+.b3 { 
+  grid-column: 3 / 4; 
+  grid-row: 2 / 4; 
+  background: #d9ead3;
+  margin-right: 5px;
+}
+
+
+.b4 { 
+  grid-column: 5 / 8; 
+  grid-row: 2 / 3; 
+  background: #ffe599;
+  align-self: start; 
+}
+
+
+.b5 { 
+  grid-column: 5 / 6; 
+  grid-row: 3 / 4; 
+  background: #fff;
+  margin-right: 5px;
+}
+
+
+.b6 { 
+  grid-column: 7 / 8; 
+  grid-row: 3 / 4; 
+  background: #d9ead3; 
+}
+
+
+
+.b1 {
+  grid-column: 1 / 8; 
+  grid-row: 1 / 2;
+  background: #b6d7a8;
+  
+
+  display: flex;
+  justify-content: space-between; /* Розводить елементи по краях (ліво-право) */
+  align-items: center;            /* Центрує ідеально по вертикалі */
+  padding: 0 20px;                /* Відступи від країв екрану */
+}
+
+
+.b1 h3 {
+  margin: 0; 
+}
+
+
+.b1 nav {
+  display: flex; 
+  gap: 15px;     
+  margin: 0;    
+}
+
+.b1 nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+
+.b7 {
+  grid-column: 1 / 8; 
+  grid-row: 4 / 5;
+  background: #cfe2f3;
+
+  display: flex;
+  flex-direction: row !important; 
+  justify-content: space-between; 
+  align-items: center;            
+  
+  min-height: 120px; 
+  padding: 0 20px;  
+}
+
+
+.b7 div {
+  margin: 0; 
+  font-weight: bold; 
+}
+
+.b7 h3 {
+  margin: 0; 
+}
